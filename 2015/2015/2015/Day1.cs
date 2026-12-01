@@ -1,4 +1,5 @@
 ﻿namespace AoC2015;
+
 public class Day1
 {
     public static List<char> ParseInput(string filename)
@@ -21,14 +22,14 @@ public class Day1
         var instructions = ParseInput(filename);
         var floor = 0;
         var count = 0;
-        while(floor != -1)
+        while (floor != -1)
         {
             floor += instructions[count] == '(' ? 1 : -1;
             count++;
         }
-        
+
         return new SolutionResult(count.ToString());
     }
 
 
-}   
+}

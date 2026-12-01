@@ -1,7 +1,10 @@
 ﻿namespace AoC.Shared;
 public static class Helpers
 {
-    public static readonly string DirectoryPath = "C:/OneDrive/Code/AdventOfCodeInputs/";
+    public static readonly string DirectoryPath =
+        Directory.Exists("C:/Data/OneDrive/Code/AdventOfCodeInputs/")
+            ? "C:/Data/OneDrive/Code/AdventOfCodeInputs/"
+            : "C:/OneDrive/Code/AdventOfCodeInputs/";
 
     public static readonly string DirectoryPathTests = "./Puzzles/";
 

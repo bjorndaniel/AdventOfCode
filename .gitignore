@@ -1,12 +1,12 @@
 .config/
 .ionide/
-.vscode/
+.vscode/*
 .paket/paket.exe
 paket.lock
 .fake
 .vs/
 .idea/
-.vscode/
+.vscode/*
 .cr/
 
 # Created by https://www.toptal.com/developers/gitignore/api/visualstudio,visualstudiocode
@@ -418,3 +418,6 @@ FodyWeavers.xsd
 # Additional files built by Visual Studio
 
 # End of https://www.toptal.com/developers/gitignore/api/visualstudio,visualstudiocode
+# VS Code: ignore everything except shared snippets
+.vscode/*
+!.vscode/*.code-snippets
