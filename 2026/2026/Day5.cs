@@ -54,34 +54,6 @@ public class Day5
             foreach (var a in seq)
             {
                 value = Apply(value, a);
-                // switch (a.Action)
-                // {
-                //     case Action.Number:
-                //         value += a.Number;
-                //         break;
-                //     case Action.Divide:
-                //         value = (long.Parse(value!) / a.Number).ToString();
-                //         break;
-                //     case Action.Multiply:
-                //         value = (long.Parse(value!) * a.Number).ToString();
-                //         break;
-                //     case Action.Octal:
-                //         value = Convert.ToString(long.Parse(value!), 8);
-                //         break;
-                //     case Action.Remove:
-                //         if (value!.Length == 1)
-                //         {
-                //             value = "0";
-                //         }
-                //         else
-                //         {
-                //             value = value[..^1];
-                //         }
-                //         break;
-                //     case Action.Replace:
-                //         value = value!.Replace(a.Number.ToString()!, a.Replacement.ToString());
-                //         break;
-                // }
             }
             numbers.Add(long.Parse(value!));
 
